@@ -23,4 +23,8 @@ public class H implements B {
     public java.util.Set<Integer> ll() {
         return new java.util.HashSet<Integer>;
     }
+
+    public void aa() {
+        System.out.println("void aa");
+    }
 }

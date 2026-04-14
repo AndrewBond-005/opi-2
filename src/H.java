@@ -27,4 +27,8 @@ public class H implements B {
     public void aa() {
         System.out.println("void aa");
     }
+
+    public long dd() {
+        return 99999;
+    }
 }

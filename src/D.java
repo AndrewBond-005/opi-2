@@ -27,8 +27,4 @@ public class D implements E, B {
     public Class qq() {
         return getClass();
     }
-
-    public java.util.Random mm() {
-        return new java.util.Random();
-    }
 }

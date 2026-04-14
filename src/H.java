@@ -19,8 +19,4 @@ public class H implements B {
     public Class qq() {
         return getClass();
     }
-
-    public java.util.Set<Integer> ll() {
-        return new java.util.HashSet<Integer>;
-    }
 }

@@ -1,4 +1,4 @@
-public class H implements B {
+public class H extends null implements B {
 
     private byte a = 1;
 
@@ -20,6 +20,10 @@ public class H implements B {
         return getClass();
     }
 
+    public int af() {
+        return -1;
+    }
+
     public java.util.Set<Integer> ll() {
         return new java.util.HashSet<Integer>;
     }
@@ -32,10 +36,6 @@ public class H implements B {
         return 99999;
     }
 
-    public int af() {
-        return -1;
-    }
-
     public Object rr() {
         return null;
     }
@@ -46,5 +46,13 @@ public class H implements B {
 
     public String nn() {
         return "++++++++++[>+++++++>++++++++++>+++>+<<<<-]>++";
+    }
+
+    public double ad() {
+        return 9.11;
+    }
+
+    public int cc() {
+        return 42;
     }
 }

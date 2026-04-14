@@ -1,4 +1,4 @@
-public class D implements E, B {
+public class D extends null implements E, B {
 
     private String k = "init";
 
@@ -28,6 +28,10 @@ public class D implements E, B {
         return getClass();
     }
 
+    public void ab() {
+        System.out.println("\n");
+    }
+
     public java.util.Random mm() {
         return new java.util.Random();
     }
@@ -40,10 +44,6 @@ public class D implements E, B {
         System.out.println("Hello world!");
     }
 
-    public void ab() {
-        System.out.println("\n");
-    }
-
     public long dd() {
         return 33;
     }
@@ -54,5 +54,13 @@ public class D implements E, B {
 
     public int ae() {
         return 9;
+    }
+
+    public java.util.Set<Integer> ll() {
+        return new java.util.HashSet<Integer>;
+    }
+
+    public byte oo() {
+        return 3;
     }
 }

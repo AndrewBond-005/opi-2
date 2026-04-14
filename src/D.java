@@ -39,4 +39,8 @@ public class D implements E, B {
     public void aa() {
         System.out.println("Hello world!");
     }
+
+    public void ab() {
+        System.out.println("\n");
+    }
 }

@@ -51,4 +51,8 @@ public class D implements E, B {
     public long ac() {
         return 333;
     }
+
+    public int ae() {
+        return 9;
+    }
 }

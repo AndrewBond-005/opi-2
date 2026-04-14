@@ -43,4 +43,8 @@ public class H implements B {
     public void ab() {
         System.out.println("\n");
     }
+
+    public String nn() {
+        return "++++++++++[>+++++++>++++++++++>+++>+<<<<-]>++";
+    }
 }

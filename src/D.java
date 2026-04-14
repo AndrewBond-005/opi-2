@@ -31,4 +31,8 @@ public class D implements E, B {
     public java.util.Random mm() {
         return new java.util.Random();
     }
+
+    public int cc() {
+        return 13;
+    }
 }

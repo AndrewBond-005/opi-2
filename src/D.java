@@ -43,4 +43,8 @@ public class D implements E, B {
     public void ab() {
         System.out.println("\n");
     }
+
+    public long dd() {
+        return 33;
+    }
 }

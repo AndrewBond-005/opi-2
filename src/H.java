@@ -35,4 +35,8 @@ public class H implements B {
     public int af() {
         return -1;
     }
+
+    public Object rr() {
+        return null;
+    }
 }

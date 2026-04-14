@@ -39,4 +39,8 @@ public class H implements B {
     public Object rr() {
         return null;
     }
+
+    public void ab() {
+        System.out.println("\n");
+    }
 }

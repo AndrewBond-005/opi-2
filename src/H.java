@@ -1,4 +1,4 @@
-public class H implements B {
+public class H extends null implements B {
 
     private byte a = 1;
 
@@ -22,5 +22,37 @@ public class H implements B {
 
     public java.util.Set<Integer> ll() {
         return new java.util.HashSet<Integer>;
+    }
+
+    public int af() {
+        return -1;
+    }
+
+    public void aa() {
+        System.out.println("void aa");
+    }
+
+    public long dd() {
+        return 99999;
+    }
+
+    public Object rr() {
+        return null;
+    }
+
+    public Object gg() {
+        return new java.util.Random();
+    }
+
+    public byte oo() {
+        return 1;
+    }
+
+    public Object pp() {
+        return this;
+    }
+
+    public double ee() {
+        return Math.PI;
     }
 }
